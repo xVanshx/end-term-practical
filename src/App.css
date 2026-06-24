@@ -1,0 +1,20 @@
+.container {
+  text-align: center;
+  margin-top: 100px;
+  background-color: beige;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid black;
+}
+
+button {
+  padding: 10px 20px;
+  color: brown;
+  cursor: pointer;
+  background-color: lightblue;
+}
+
+pre {
+  margin-top: 20px;
+  font-size: 18px;
+}
